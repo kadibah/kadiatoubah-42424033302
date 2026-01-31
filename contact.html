@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+            main {
+            max-width: 600px;
+            margin: auto;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(15, 15, 15, 0.2);
+            border-radius: 10px;
+            padding-top:  10 15PX;
+            padding-bottom: 15PX;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        input, textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        textarea {
+            resize: none;
+            height: 100px;
+        }
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background-color:rgb(226, 43, 101);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color:rgb(226, 43, 101);
+        }
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            gap: 10px;
+        }
+        .social-icons a {
+            text-decoration: none;
+            color: white;
+            background-color: rgb(226, 43, 101);
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        .social-icons a:hover {
+            background-color: rgb(226, 43, 113);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contactez-Nous</h1>
+    </header>
+    <nav>
+        <div class="nav">
+            <ul>  
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="etude.html">Etudes</a></li>
+                <li><a href="competences.html">competence</a></li>
+                <li><a href="projet.html">Projet</a></li>
+                <li><a href="contact.html">contacter-moi</a></li>
+                <li><a href="photos.html">photos</a></li>
+             </ul>
+            
+        </div>
+    </nav>
+    <main>
+        <h2>Envoyez-nous un message</h2>
+        <form action="traitement_formulaire.php" method="post">
+            <label for="prenom">Prénom(s) et Nom :</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom et nom" required>
+
+            <label for="adresse">Adresse actuelle :</label>
+            <input type="text" id="adresse" name="adresse" placeholder="Votre adresse actuelle" required>
+
+            <label for="telephone">Contacts téléphoniques :</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="Votre numéro de téléphone" required>
+
+            <label for="objet">Objet :</label>
+            <input type="text" id="objet" name="objet" placeholder="Sujet de votre message" required>
+
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" placeholder="Écrivez votre commentaire ici" required></textarea>
+
+            <div class="button-group">
+                <button type="submit">Envoyer</button>
+                <button type="reset">Réinitialiser</button>
+            </div>
+        </form>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/queunkadibobo.bah?mibextid=ZbWKwL" target="_blank">F</a>
+            <a href="https://kadiatoubah8342@gmail.com " target="_blank">@</a>
+            <a href="https://whatsapp.com" target="_blank">W</a>
+        </div>
+        <br>
+        <br>
+    </main>
+    <footer>
+        copyright tout droit resever &copy; à kadiatou Bah 24/1er/2026 
+    </footer>
+   
+</body>
+</html>
+        
+        

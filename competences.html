@@ -1,0 +1,113 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="icon" type="image/x-icon" href="../Image/Tid.png">
+    <style>
+          /*HEADER */ 
+       header {
+    background-color: #179fda;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+             footer {
+    background-color: #179fda;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 60px;
+}
+        /* NAVIGATION */
+                  nav { background: #444; } 
+        .nav 
+        { list-style: none; 
+            display: flex; 
+            justify-content: center; 
+            padding: 10px 0;
+      } 
+        .nav li { margin: 0 15px; } 
+        .nav a { color: white;
+             text-decoration: none;
+              font-weight: bold; 
+              transition: 0.3s; 
+              }
+         .nav a:hover { color: #ffcc00; } 
+        /* COMPETENCES */ 
+         .competences
+          { text-align: center; 
+            padding: 40px 20px; } 
+         .skills-container
+          { max-width: 900px;
+             margin: 40px auto;
+              display: grid;
+               grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                gap: 25px; }
+          .skill { background: white;
+             padding: 20px;
+              border-radius: 10px;
+               box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+             } 
+          .skill h3 { margin-bottom: 10px; } 
+          /* BARRES DE PROGRESSION */ 
+          .progress { background: #ddd; 
+            height: 10px;
+             border-radius: 5px; 
+             overflow: hidden;
+              margin-bottom: 10px;
+             } 
+          .progress span { display: block; 
+            height: 100%; 
+            background: #ab20d6;
+         }
+    </style>
+</head>
+<body>
+     
+    <header> 
+        <h1>Mon Portfolio</h1> 
+    </header>
+     <nav>
+         <ul class="nav"> <li><a href="index.html">Accueil</a></li>
+             <li><a href="apropos.html">À propos</a></li> 
+             <li><a href="etude.html">Études</a></li>
+              <li><a href="projet.html">Projets</a></li> 
+              <li><a href="contact.html">Contact</a></li>
+             <li><a href="photos.html">Photos</a></li> 
+        </ul>
+     </nav>
+     <main class="competences"> 
+        <h2>Mes compétences</h2> <p>Ce que je maîtrise et utilise au quotidien</p> 
+        <section class="skills-container"> 
+            <div class="skill">
+                     <h3>HTML / CSS</h3>
+                     <div class="progress"><span style="width: 80%"></span></div> 
+                      <p>Création de sites web modernes et responsives.</p> </div>
+             <div class="skill">
+                     <h3>Photoshop & Adobe</h3>
+                     <div class="progress"><span style="width: 70%"></span></div>
+                     <p>Création d’identités visuelles et d’affiches publicitaires.</p>
+             </div> 
+             <div class="skill"> 
+                        <h3>JavaScript</h3>
+                         <div class="progress"><span style="width: 50%"></span></div> 
+                        <p>Interactions dynamiques et animations.</p>
+            </div>
+            <div class="skill">
+                             <h3>Réseaux & Télécom</h3> 
+                             <div class="progress"><span style="width: 60%"></span> </div> 
+                            <p>Configuration de systèmes informatiques et création de réseaux LAN, PAN, WAN.</p>
+            </div>
+             <div class="skill"> 
+                            <h3>Architecture & Maintenance Informatique</h3>
+                            <div class="progress"><span style="width: 80%"></span></div> 
+                            <p>Réparation et proposition de solutions matérielles.</p>
+             </div> 
+    </section>
+    <footer>
+        copyright tout droit resever &copy; à kadiatou Bah 24/1er/2026 
+</footer>
+ </main>
+</body>
+</html>

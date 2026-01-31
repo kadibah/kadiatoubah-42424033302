@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Mes projets</title>
+   <style>
+    /*body*/
+       body {
+    margin: 0%;
+    padding: 0%;
+   
+}
+       footer {
+        background-color: #179fda;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 60px;
+}
+/*Header*/ 
+  header {
+    background-color: #179fda;
+    color: white;
+    padding: 7px;
+    text-align: center;
+}
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li a {
+        padding: 12px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+}
+       /* NAVIGATION */
+                  nav { background: #444; } 
+        .nav 
+        { list-style: none; 
+            display: flex; 
+            justify-content: center; 
+            padding: 10px 0; } 
+        .nav li { margin: 0 15px; } 
+        .nav a { color: white;
+             text-decoration: none;
+              font-weight: bold; 
+              transition: 0.3s; }
+         .nav a:hover { color: #ffcc00; } 
+} 
+
+/* =========================
+   MAIN CONTENT
+========================= */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+main h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+main p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+.projects section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project h3 {
+    color: #2a5298;
+    margin-bottom: 10px;
+}
+
+.project p {
+    text-align: left;
+    color: #444;
+}
+
+   </style>
+</head>
+
+<body>
+
+<header>
+   <h1> Bienvenue dans Mon Portfolio</h1>
+</header>
+
+<nav>
+   <ul class="nav">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="apropos.html">À propos</a></li>
+      <li><a href="etude.html">Études</a></li>
+      <li><a href="competences.html">Compétences</a></li>
+      <li><a href="contact.html">Contactez-moi</a></li>
+      <li><a href="photos.html">Photos</a></li>
+   </ul>
+</nav>
+
+<main class="projects">
+   <h2>Mes projets</h2>
+   <p>Quelques réalisations personnelles</p>
+
+   <section>
+      <article class="project">
+         <h3>   Architecture et Maintenace informatique</h3>
+         <p>Réparer des appareils informatiques d'une entreprise</p>
+      </article>
+
+      <article class="project">
+         <h3>Programme de gestion en C</h3>
+         <p>Gestion informatique pour une Ecole</p>
+      </article>
+
+      <article class="project">
+         <h3>Site Portfolio</h3>
+         <p>Site personnel réalisé en HTML et CSS</p>
+      </article>
+
+      <article class="project">
+         <p>
+            🌟 <strong>Après mes études</strong> :<br>
+            Mon ambition est de travailler sur des solutions innovantes en informatique.<br><br>
+
+            😊 <strong>Mes passions</strong> :<br>
+            J’adore coder, relever des défis techniques et explorer de nouvelles technologies 🚀.
+            Mon rêve est de devenir une experte reconnue et de partager mes connaissances.
+         </p>
+      </article>
+   </section>
+</main>
+<footer>
+    copyright tout droit resever &copy; à kadiatou Bah 24/1er/2026 
+</footer>
+
+
+</body>
+</html>
